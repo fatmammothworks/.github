@@ -3,7 +3,8 @@
 **Canonical Name:** Fat Mammoth Works  
 **Domain:** `fatmammothworks.com`  
 **GitHub Organization:** `github.com/fatmammothworks`  
-**Version:** 1.0 · 2026-12-08
+**Email:** `hello@fatmammothworks.com` (general) · `feedback@fatmammothworks.com` (project feedback; use `?subject=[ProjectName]%20Feedback` in `mailto:` links)  
+**Version:** 1.1 · 2026-12-13
 
 ---
 
