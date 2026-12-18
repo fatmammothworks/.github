@@ -1,0 +1,118 @@
+/* ==========================================================================
+   Fat Mammoth Works — Tailwind CSS v4 + shadcn/ui Semantic Design Tokens
+   Canonical source: fat-mammoth-brand/assets/tokens.css
+   Dark-first industrial palette (Graphite / Warm Bone / Signal Vermilion).
+   Drop into app/globals.css or import right after `@import "tailwindcss";`.
+   ========================================================================== */
+
+:root {
+  /* Canonical FMW Brand Primitives */
+  --fmw-bg: #121418;          /* Graphite — primary dark surface */
+  --fmw-surface: #191c22;     /* Elevated Graphite — cards, popovers */
+  --fmw-surface-2: #22262f;   /* Secondary surface — inputs, subtle fills */
+  --fmw-border: #2c313d;      /* Hairline steel border */
+  --fmw-ink: #f5f3ee;         /* Warm Bone — primary light-on-dark ink */
+  --fmw-muted: #8b92a0;       /* Muted Slate — secondary labels & metadata */
+  --fmw-accent: #ff5a26;      /* Signal Vermilion — primary CTAs & focus */
+  --fmw-accent-fg: #121418;   /* High-contrast ink on Signal Vermilion */
+  --fmw-danger: #ef4444;      /* Destructive actions */
+  --fmw-success: #22c55e;     /* Verified / pass states */
+  --fmw-warning: #f59e0b;     /* Caution / degraded states */
+
+  /* shadcn/ui Semantic Tokens (Dark-First Default) */
+  --background: var(--fmw-bg);
+  --foreground: var(--fmw-ink);
+  --card: var(--fmw-surface);
+  --card-foreground: var(--fmw-ink);
+  --popover: var(--fmw-surface);
+  --popover-foreground: var(--fmw-ink);
+  --primary: var(--fmw-accent);
+  --primary-foreground: var(--fmw-accent-fg);
+  --secondary: var(--fmw-surface-2);
+  --secondary-foreground: var(--fmw-ink);
+  --muted: var(--fmw-surface-2);
+  --muted-foreground: var(--fmw-muted);
+  --accent: var(--fmw-surface-2);
+  --accent-foreground: var(--fmw-ink);
+  --destructive: var(--fmw-danger);
+  --destructive-foreground: #ffffff;
+  --border: var(--fmw-border);
+  --input: var(--fmw-border);
+  --ring: var(--fmw-accent);
+
+  /* Chart Series (5-step high-legibility dark palette) */
+  --chart-1: #ff5a26;
+  --chart-2: #38bdf8;
+  --chart-3: #22c55e;
+  --chart-4: #f59e0b;
+  --chart-5: #a78bfa;
+
+  /* Crisp Industrial Geometry */
+  --radius: 0.375rem; /* 6px — utilitarian, non-bubbly */
+}
+
+/* Optional Light Theme (.light on <html>) — Warm Bone Paper */
+.light {
+  --background: #f5f3ee;
+  --foreground: #121418;
+  --card: #ffffff;
+  --card-foreground: #121418;
+  --popover: #ffffff;
+  --popover-foreground: #121418;
+  --primary: #d94314;         /* Deepened Vermilion for WCAG AA on light */
+  --primary-foreground: #ffffff;
+  --secondary: #e9e6de;
+  --secondary-foreground: #121418;
+  --muted: #e9e6de;
+  --muted-foreground: #525866;
+  --accent: #e9e6de;
+  --accent-foreground: #121418;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #d4d0c7;
+  --input: #d4d0c7;
+  --ring: #d94314;
+}
+
+/* Tailwind CSS v4 Theme Mapping */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 6px);
+
+  --font-display: "Space Grotesk", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Tabular figures for spec/data tables and counters */
+.font-mono,
+[data-numeric="true"] {
+  font-variant-numeric: tabular-nums;
+}
